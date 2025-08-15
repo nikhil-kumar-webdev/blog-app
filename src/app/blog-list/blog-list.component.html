@@ -1,0 +1,16 @@
+<h2>Blogs</h2>
+<div class="empty-state">
+  No blogs available. <a routerLink="/blogs/new">Add your first blog</a>
+</div>
+
+<div class="blog-card" *ngFor="let blog of blogs">
+  <h3>{{ blog.title }}</h3>
+  <p><em>by {{ blog.author }} | {{ blog.date }}</em></p>
+  <img *ngIf="blog.imageUrl" [src]="blog.imageUrl" alt="blog image" />
+  <p>{{ blog.content }}</p>
+
+  <div class="actions">
+    <button (click)="editBlog(blog.id)">Edit</button>
+    <button (click)="deleteBlog(blog.id)">Delete</button>
+  </div>
+</div>

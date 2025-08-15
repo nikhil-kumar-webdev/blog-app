@@ -1,0 +1,23 @@
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  background-color: #121212;
+  color: #eee;
+  min-height: 60vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.blog-card{
+  background-color:blue
+}
+/* app.component.css or any component.css */
+body, html {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+button {
+  background-color: var(--primary-color);
+  color: var(--text-color);
+}

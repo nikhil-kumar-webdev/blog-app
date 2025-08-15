@@ -1,0 +1,35 @@
+<h2>{{ isEdit ? 'Edit Blog' : 'Add New Blog' }}</h2>
+<form (ngSubmit)="save()">
+  <input
+    type="text"
+    [(ngModel)]="title"
+    name="title"
+    placeholder="Title"
+    required
+  />
+
+  <textarea
+    [(ngModel)]="content"
+    name="content"
+    placeholder="Content"
+    rows="6"
+    required
+  ></textarea>
+
+  <input
+    type="text"
+    [(ngModel)]="author"
+    name="author"
+    placeholder="Author"
+    required
+  />
+
+  <input
+    type="text"
+    [(ngModel)]="imageUrl"
+    name="imageUrl"
+    placeholder="Image URL (optional)"
+  />
+
+  <button type="submit">{{ isEdit ? 'Save Changes' : 'Add Blog' }}</button>
+</form>

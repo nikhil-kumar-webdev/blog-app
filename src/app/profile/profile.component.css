@@ -1,0 +1,10 @@
+.profile-card {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #1e1e1e;
+  color: #eee;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.6);
+  font-family: 'Segoe UI', sans-serif;
+}

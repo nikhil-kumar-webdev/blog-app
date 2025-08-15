@@ -1,0 +1,9 @@
+<h1>All Blog Posts</h1>
+<div *ngFor="let post of posts$ | async" class="post">
+  <h2>{{ post.title }}</h2>
+  <img [src]="post.imageUrl" alt="Blog image" />
+  <p><strong>Posted on:</strong> {{ post.date | date }}</p>
+  <p><strong>Author:</strong> {{ post.author }}</p>
+  <p>{{ post.content }}</p>
+  <hr />
+</div>

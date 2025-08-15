@@ -1,0 +1,49 @@
+h2 {
+  color: #9c27b0;
+  margin-bottom: 20px;
+}
+
+.empty-state {
+  font-style: italic;
+  color: #bbb;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.blog-card {
+  background-color: #1e1e1e;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 0 10px #000;
+  color: #ddd;
+}
+
+.blog-card img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: 15px 0;
+}
+
+.blog-card .actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.blog-card button {
+  background-color: #9c27b0;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.blog-card button:hover {
+  background-color: #7b1fa2;
+}

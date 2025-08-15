@@ -1,0 +1,21 @@
+<h2>Add New Blog</h2>
+<form (ngSubmit)="addBlog()">
+  <input type="text" [(ngModel)]="title" name="title" placeholder="Title" required />
+  
+  <textarea
+    [(ngModel)]="content"
+    name="content"
+    placeholder="Content"
+    rows="5"
+    required
+  ></textarea>
+  
+  <input
+    type="text"
+    [(ngModel)]="imageUrl"
+    name="imageUrl"
+    placeholder="Image URL (optional)"
+  />
+  
+  <button type="submit">Add Blog</button>
+</form>

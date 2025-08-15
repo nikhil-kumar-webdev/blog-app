@@ -1,0 +1,47 @@
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: #1e1e1e;
+  border-radius: 12px;
+  box-shadow: 0 0 20px #000;
+  color: #eee;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+input[type='text'],
+textarea {
+  padding: 14px;
+  font-size: 16px;
+  background-color: #333;
+  border: 1px solid #555;
+  border-radius: 7px;
+  color: #eee;
+  resize: vertical;
+  transition: border-color 0.3s ease;
+}
+
+input[type='text']:focus,
+textarea:focus {
+  outline: none;
+  border-color: #9c27b0;
+  background-color: #2a2a2a;
+}
+
+button {
+  padding: 14px;
+  font-size: 18px;
+  background-color: #9c27b0;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor:pointer;
+  font-size:600;
+  transition:background-color 0.3ease;
+}
+button:hover {
+background-color: #7b1fa2;
+}

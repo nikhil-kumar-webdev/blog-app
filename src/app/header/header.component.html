@@ -1,0 +1,10 @@
+<header class="navbar">
+  <div class="logo">MyBlog</div>
+  <nav class="nav-links">
+    <a routerLink="/dashboard" routerLinkActive="active">Dashboard</a>
+    <a routerLink="/blogs" routerLinkActive="active">Blogs</a>
+    <a routerLink="/profile" routerLinkActive="active">Profile</a>
+    <a routerLink="/login" routerLinkActive="active">Login</a>
+     <button (click)="toggleTheme()">{{ themeIcon }}</button>
+  </nav>
+</header>
